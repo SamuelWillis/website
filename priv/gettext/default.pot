@@ -11,18 +11,18 @@
 msgid ""
 msgstr ""
 
-#: lib/samuel_willis_web/components/core_components.ex:368
+#: lib/samuel_willis_web/components/core_components.ex:375
 #, elixir-autogen, elixir-format
 msgid "Actions"
 msgstr ""
 
-#: lib/samuel_willis_web/components/layouts.ex:123
-#: lib/samuel_willis_web/components/layouts.ex:135
+#: lib/samuel_willis_web/components/layouts.ex:126
+#: lib/samuel_willis_web/components/layouts.ex:141
 #, elixir-autogen, elixir-format
 msgid "Attempting to reconnect"
 msgstr ""
 
-#: lib/samuel_willis_web/components/layouts.ex:130
+#: lib/samuel_willis_web/components/layouts.ex:133
 #, elixir-autogen, elixir-format
 msgid "Something went wrong!"
 msgstr ""
@@ -32,7 +32,7 @@ msgstr ""
 msgid "We can't find the internet"
 msgstr ""
 
-#: lib/samuel_willis_web/components/core_components.ex:74
+#: lib/samuel_willis_web/components/core_components.ex:81
 #, elixir-autogen, elixir-format
 msgid "close"
 msgstr ""

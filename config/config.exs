@@ -22,6 +22,11 @@ config :samuel_willis, SamuelWillisWeb.Endpoint,
   pubsub_server: SamuelWillis.PubSub,
   live_view: [signing_salt: "JU7dqL/Q"]
 
+# Configure LiveView
+config :phoenix_live_view,
+  # the attribute set on all root tags. Used for Phoenix.LiveView.ColocatedCSS.
+  root_tag_attribute: "phx-r"
+
 # Configures the mailer
 #
 # By default it uses the "Local" adapter which stores the emails
@@ -42,13 +47,14 @@ config :esbuild,
 
 # Configure tailwind (the version is required)
 config :tailwind,
-  version: "4.3.0",
+  version: "4.3.3",
   samuel_willis: [
     args: ~w(
       --input=assets/css/app.css
       --output=priv/static/assets/css/app.css
     ),
-    cd: Path.expand("..", __DIR__)
+    cd: Path.expand("..", __DIR__),
+    env: %{"NODE_PATH" => [Path.expand("../deps", __DIR__), Mix.Project.build_path()]}
   ]
 
 # Configures Elixir's Logger

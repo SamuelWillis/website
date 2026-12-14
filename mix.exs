@@ -53,6 +53,13 @@ defmodule SamuelWillis.MixProject do
     [
       {:bandit, "~> 1.5"},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
+      {:daisyui,
+       github: "saadeghi/daisyui",
+       tag: "v5.5.20",
+       sparse: "packages/bundle",
+       app: false,
+       compile: false,
+       depth: 1},
       {:dialyxir, "~> 1.3", only: [:dev, :test], runtime: false},
       {:dns_cluster, "~> 0.3.0"},
       {:ecto_sql, "~> 3.10"},
@@ -75,7 +82,7 @@ defmodule SamuelWillis.MixProject do
       {:makeup_html, ">= 0.0.0", runtime: false},
       {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
       {:nimble_publisher, "~> 2.0"},
-      {:phoenix, "~> 1.8.1"},
+      {:phoenix, "~> 1.8.18"},
       {:tidewave, "~> 0.9", only: :dev},
       {:phoenix_ecto, "~> 4.4"},
       {:phoenix_html, "~> 4.1"},
@@ -111,7 +118,7 @@ defmodule SamuelWillis.MixProject do
         "esbuild samuel_willis --minify",
         "phx.digest"
       ],
-      precommit: ["compile --warning-as-errors", "deps.unlock --unused", "format", "test"]
+      precommit: ["compile --warnings-as-errors", "deps.unlock --unused", "format", "test"]
     ]
   end
 end

@@ -6,12 +6,18 @@ import Config
 # which you should run after static files are built and
 # before starting your production server.
 config :samuel_willis, SamuelWillisWeb.Endpoint,
+  cache_static_manifest: "priv/static/cache_manifest.json"
+
+config :samuel_willis, SamuelWillisWeb.Endpoint,
   force_ssl: [
     hsts: true,
     host: nil,
-    rewrite_on: [:x_forwarded_host, :x_forwarded_port, :x_forwarded_proto]
-  ],
-  cache_static_manifest: "priv/static/cache_manifest.json"
+    rewrite_on: [:x_forwarded_host, :x_forwarded_port, :x_forwarded_proto],
+    exclude: [
+      # paths: ["/health"],
+      hosts: ["localhost", "127.0.0.1"]
+    ]
+  ]
 
 # Configures Swoosh API Client
 config :swoosh, api_client: Swoosh.ApiClient.Req
