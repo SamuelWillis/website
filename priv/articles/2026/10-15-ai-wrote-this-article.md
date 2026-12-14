@@ -156,6 +156,22 @@ There's a couple things to keep in mind for Macs.
 
 ### What I learnt
 
+Through all of this, I learnt a couple things.
+
+First, the hardest part to getting started was:
+
+1. Figuring out what models I could actually run locally
+2. Figuring out the safe way to download said models to run locally
+
+After this, it was relatively simple to get going.
+It is also clear that _a lot_ can go into tuning how you're running the model to ensure the best performance possible.
+
+Finally, I get to use some **super** beefy models at work and their capabilities far far exceed what I was able to do locally.
+I was hoping to vibe code a small presentation application and present this stuff at work but could barely get the models started.
+
+Overall, this was actually quite fun and got me a bit energized about the space.
+I'll likely return to this in a bit to check in on how the models are doing and try some things out.
+
 --- 
 
 ## AI Wrote this part
