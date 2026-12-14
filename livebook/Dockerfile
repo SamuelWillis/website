@@ -1,4 +1,4 @@
-FROM ghcr.io/livebook-dev/livebook:0.18.5
+FROM ghcr.io/livebook-dev/livebook:0.19.2
 
 # Apps configuration
 ENV LIVEBOOK_APPS_PATH "/apps"
