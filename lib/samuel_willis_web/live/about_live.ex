@@ -11,7 +11,7 @@ defmodule SamuelWillisWeb.AboutLive do
         </h1>
         <p>
           I am a Software Engineer currently working at
-          <.link class="link link-primary" href="https://www.hiive.com/">Hiive</.link>
+          <.link class="link link-primary" href="https://www.clarity.com/"><s>Hiive</s> Clarity</.link>
         </p>
         <p>
           I am an avid cyclist who can generally be found outside in my off time.
