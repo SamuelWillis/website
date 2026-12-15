@@ -55,7 +55,7 @@ defmodule SamuelWillis.MixProject do
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:daisyui,
        github: "saadeghi/daisyui",
-       tag: "v5.5.20",
+       tag: "v5.8.3",
        sparse: "packages/bundle",
        app: false,
        compile: false,
