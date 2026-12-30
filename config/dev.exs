@@ -1,5 +1,9 @@
 import Config
 
+config :ash,
+  policies: [show_policy_breakdowns?: true],
+  keyset_signing_secret: "roRcM1MQRj16/BOVngyS762t6azwxye20LQ4XXdhi98"
+
 # Configure your database
 config :samuel_willis, SamuelWillis.Repo,
   username: System.get_env("DATABASE_USER"),
