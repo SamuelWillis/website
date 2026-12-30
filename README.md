@@ -112,3 +112,24 @@ After my ugly first pass I would like to:
     * Different seeds?
     * Choose your own seeds?
 
+
+## Habits & Ash
+
+First installed Ash with:
+
+```bash
+mix archive.install hex igniter_new
+mix igniter.install ash
+```
+
+Manually created resource with:
+
+```bash
+mkdir -p lib/samuel_willis/habits && \
+  touch $_/habit.ex && \
+  touch lib/samuel_willis/habits.ex
+```
+
+Then followed the guide
+
+https://ash.hexdocs.pm/get-started.html

@@ -29,6 +29,8 @@ config :ash,
   many_to_many_destroy_destination_on_match?: true,
   known_types: [AshPostgres.Timestamptz, AshPostgres.TimestamptzUsec]
 
+config :samuel_willis, :ash_domains, [SamuelWillis.Habits]
+
 config :spark,
   formatter: [
     remove_parens?: true,
