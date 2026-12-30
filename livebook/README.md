@@ -6,8 +6,8 @@ This directory contains the Livebook files used as applications.
 
 To set these up you will need Livebook installed on your machine.
 
-Open up Livebook and add the `WEBSITE_RELEASE_NODE` and
-`WEBSITE_RELEASE_COOKIE` to your hub, or session.
+Open up Livebook and add the `LB_WEBSITE_RELEASE_NODE` and
+`LB_WEBSITE_RELEASE_COOKIE` to your hub, or session.
 
 With that done, open up any of the `.livemd` files in this directory with
 Livebook.
@@ -24,8 +24,8 @@ command like the following:
 iex --sname samuel_willis --cookie secret -S mix phx.server
 ```
 
-Then set the `WEBSITE_RELEASE_NODE=samuel_willis` and
-`WEBSITE_RELEASE_COOKIE=secret`
+Then set the `LB_WEBSITE_RELEASE_NODE=samuel_willis` and
+`LB_WEBSITE_RELEASE_COOKIE=secret`
 
 > [!NOTE]
 > While running MacOS and the livebook app the above results in connection
