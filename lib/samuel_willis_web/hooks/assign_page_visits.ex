@@ -13,7 +13,7 @@ defmodule SamuelWillisWeb.Hooks.AssignPageVisits do
   defp assign_page_visits(_params, uri, socket) do
     uri = URI.parse(uri)
 
-    page_visits = SamuelWillis.Metrics.get_path_visits(uri.path)
+    page_visits = SamuelWillis.Metrics.get_path_visits!(uri.path)
 
     {:cont, assign(socket, :page_visits, page_visits)}
   end
