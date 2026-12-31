@@ -9,7 +9,7 @@ defmodule SamuelWillis.MetricsTest do
 
   @path "/test/path"
 
-  describe "get_path_visits/1" do
+  describe "get_path_visits!/1" do
     test "returns count of visits" do
       today = Date.utc_today()
       yesterday = Date.add(today, -1)
@@ -17,13 +17,13 @@ defmodule SamuelWillis.MetricsTest do
       Repo.insert!(%Metric{date: today, path: @path, visits: 5})
       Repo.insert!(%Metric{date: yesterday, path: @path, visits: 5})
 
-      visits = Metrics.get_path_visits(@path)
+      visits = Metrics.get_path_visits!(@path)
 
       assert visits == 10
     end
 
     test "returns 0 for path without visits" do
-      visits = Metrics.get_path_visits(@path)
+      visits = Metrics.get_path_visits!(@path)
 
       assert visits === 0
     end
@@ -74,7 +74,7 @@ defmodule SamuelWillis.MetricsTest do
     end
 
     test "raises error" do
-      assert_raise Ecto.ChangeError, fn ->
+      assert_raise Ash.Error.Invalid, fn ->
         Metrics.upsert!(10, "/path")
       end
     end
