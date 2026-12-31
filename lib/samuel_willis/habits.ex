@@ -3,5 +3,6 @@ defmodule SamuelWillis.Habits do
 
   resources do
     resource SamuelWillis.Habits.Habit
+    resource SamuelWillis.Habits.Completion
   end
 end
