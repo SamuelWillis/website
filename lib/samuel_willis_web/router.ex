@@ -38,7 +38,6 @@ defmodule SamuelWillisWeb.Router do
     end
 
     resources "/articles", ArticlesController, only: [:index, :show]
-    resources "/metrics", MetricsController, only: [:index]
   end
 
   # Enable LiveDashboard and Swoosh mailbox preview in development
