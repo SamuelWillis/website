@@ -101,11 +101,11 @@ jobs:
       - uses: superfly/flyctl-actions/setup-flyctl@1.6
 
       - name: Deploy website
-        run: flyctl deploy --depot=false
+        run: flyctl deploy --remote-only
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_WEBSITE_API_TOKEN }}
 
       - name: Deploy metrics app
-        run: flyctl deploy --depot=false ./livebook/
+        run: flyctl deploy --remote-only ./livebook/
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_METRICS_API_TOKEN }}
